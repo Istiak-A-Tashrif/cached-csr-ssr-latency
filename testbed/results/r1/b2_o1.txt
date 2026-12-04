@@ -1,0 +1,18 @@
+revB2T periodic R (prospective)    worst |dev| 0.051  deciles >0.05: 1/6  CI excludes 0: 0/6
+revB2T periodic R2 declared rate   worst |dev| 0.025  deciles >0.05: 0/5  CI excludes 0: 0/5
+revB2T periodic R2 realized rate   worst |dev| 0.026  deciles >0.05: 0/5  CI excludes 0: 0/5
+revB2T onoff    R (prospective)    worst |dev| 0.063  deciles >0.05: 2/4  CI excludes 0: 1/4
+revB2T onoff    R2 declared rate   worst |dev| 0.058  deciles >0.05: 2/4  CI excludes 0: 0/4
+revB2T onoff    R2 realized rate   worst |dev| 0.042  deciles >0.05: 0/4  CI excludes 0: 1/4
+revB2T trace    R (prospective)    worst |dev| 0.159  deciles >0.05: 6/6  CI excludes 0: 5/6
+revB2T trace    R2 declared rate   worst |dev| 0.152  deciles >0.05: 5/6  CI excludes 0: 5/6
+revB2T trace    R2 realized rate   worst |dev| 0.074  deciles >0.05: 1/6  CI excludes 0: 1/6
+revB2R periodic R (prospective)    worst |dev| 0.051  deciles >0.05: 1/4  CI excludes 0: 0/4
+revB2R periodic R2 declared rate   worst |dev| 0.035  deciles >0.05: 0/4  CI excludes 0: 0/4
+revB2R periodic R2 realized rate   worst |dev| 0.039  deciles >0.05: 0/4  CI excludes 0: 0/4
+revB2R onoff    R (prospective)    worst |dev| 0.082  deciles >0.05: 2/3  CI excludes 0: 2/3
+revB2R onoff    R2 declared rate   worst |dev| 0.078  deciles >0.05: 2/3  CI excludes 0: 3/3
+revB2R onoff    R2 realized rate   worst |dev| 0.034  deciles >0.05: 0/3  CI excludes 0: 1/3
+revB2R trace    R (prospective)    worst |dev| 0.057  deciles >0.05: 1/4  CI excludes 0: 1/4
+revB2R trace    R2 declared rate   worst |dev| 0.043  deciles >0.05: 0/4  CI excludes 0: 1/4
+revB2R trace    R2 realized rate   worst |dev| 0.023  deciles >0.05: 0/3  CI excludes 0: 0/3

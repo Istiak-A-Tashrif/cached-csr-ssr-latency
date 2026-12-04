@@ -1,0 +1,139 @@
+{
+ "tag": "revB2T",
+ "stale": {
+  "ssr-feoff-rdttl-tau5-a0.6-onoff": [
+   0.25390625,
+   0.2381486006323249
+  ],
+  "ssr-fettl-rdttl-tau5-a0.6-onoff": [
+   0.3854166666666667,
+   0.38312344777713997
+  ],
+  "csr-fettl-rdpush-tau5-a0.6-onoff": [
+   0.06901041666666667,
+   0.0720510583480441
+  ],
+  "ssr-fepush-rdpush-a0.6-onoff": [
+   0.020833333333333332,
+   0.026654992789410293
+  ]
+ },
+ "latency": {
+  "ssr-feoff-rdttl-tau5-a0.6-onoff|initial": [
+   360.44218749995343,
+   357.5883025591401
+  ],
+  "ssr-feoff-rdttl-tau5-a0.6-onoff|nav": [
+   189.7038352272886,
+   185.7811252165586
+  ],
+  "ssr-fettl-rdttl-tau5-a0.6-onoff|initial": [
+   345.5640625000815,
+   341.46270449851266
+  ],
+  "ssr-fettl-rdttl-tau5-a0.6-onoff|nav": [
+   172.21647727272514,
+   170.4785207848968
+  ],
+  "csr-fettl-rdpush-tau5-a0.6-onoff|initial": [
+   1321.3671874998836,
+   1333.7171791160208
+  ],
+  "csr-fettl-rdpush-tau5-a0.6-onoff|nav": [
+   102.36619318188274,
+   102.74016330318014
+  ],
+  "ssr-fepush-rdpush-a0.6-onoff|initial": [
+   361.0718750000815,
+   351.74692250653766
+  ],
+  "ssr-fepush-rdpush-a0.6-onoff|nav": [
+   186.32940340911526,
+   182.94283486450277
+  ]
+ },
+ "outcome_calibration": {
+  "1": [
+   265,
+   0.14464774403668126,
+   0.11320754716981132
+  ],
+  "2": [
+   250,
+   0.2584755584448249,
+   0.232
+  ],
+  "3": [
+   398,
+   0.34911247228324366,
+   0.2989949748743719
+  ],
+  "4": [
+   128,
+   0.43791340076237717,
+   0.375
+  ],
+  "5": [
+   56,
+   0.540035004855031,
+   0.44642857142857145
+  ],
+  "6": [
+   21,
+   0.6428173397411896,
+   0.6666666666666666
+  ],
+  "7": [
+   4,
+   0.7650347711720088,
+   0.5
+  ],
+  "8": [
+   3,
+   0.8675800038368423,
+   1.0
+  ]
+ },
+ "criteria": {
+  "W1 pooled MAE <= 0.03": [
+   true,
+   "0.0067"
+  ],
+  "W2 every cell within 0.05": [
+   true,
+   "max 0.0158"
+  ],
+  "W3 orderings": [
+   true,
+   "5/5"
+  ],
+  "W4 oracle integrity": [
+   true,
+   "ahead 0, runs without writes 0, errors 0, purge lag p99 7 ms"
+  ],
+  "W5 predictions before runs": [
+   true,
+   "16/16"
+  ],
+  "L1 mean latency error <= 3%": [
+   true,
+   "1.34% over 8 (cell, action)"
+  ],
+  "L2 every (cell, action) within max(5%, 10 ms)": [
+   true,
+   "max 2.58%"
+  ],
+  "O1 outcome calibration (deciles, n >= 100) within 0.05": [
+   false,
+   "1: n=265 pred 0.145 obs 0.113; 2: n=250 pred 0.258 obs 0.232; 3: n=398 pred 0.349 obs 0.299; 4: n=128 pred 0.438 obs 0.375; 5: n=56 pred 0.540 obs 0.446; 6: n=21 pred 0.643 obs 0.667; 7: n=4 pred 0.765 obs 0.500; 8: n=3 pred 0.868 obs 1.000"
+  ],
+  "O2 Brier skill > 0": [
+   true,
+   "Brier 0.1539 ref 0.3100 skill +0.504; top-1 0.894 over 3072 views"
+  ],
+  "O3 Brier - expected Brier <= 0.03": [
+   true,
+   "+0.0097"
+  ]
+ }
+}

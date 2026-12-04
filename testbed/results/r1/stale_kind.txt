@@ -1,0 +1,10 @@
+revT    views  41472 stale 18506  self-correcting   61 (0.3% of stale)  csr kept  2194  ssr framework  8095  via api  8156
+revR    views  41472 stale 14634  self-correcting    0 (0.0% of stale)  csr kept  1602  ssr framework  6094  via api  6938
+revB2T  views   9216 stale  2134  self-correcting    0 (0.0% of stale)  csr kept   177  ssr framework  1196  via api   761
+revB2R  views   9216 stale  1513  self-correcting    0 (0.0% of stale)  csr kept    49  ssr framework   779  via api   685
+revHT   views  18432 stale  4389  self-correcting    0 (0.0% of stale)  csr kept   200  ssr framework  2106  via api  2083
+revHR   views  18432 stale  3316  self-correcting    0 (0.0% of stale)  csr kept   149  ssr framework  1699  via api  1468
+revCCT  views  18432 stale  4862  self-correcting    0 (0.0% of stale)  csr kept   184  ssr framework  2221  via api  2457
+revCCR  views  18432 stale  5672  self-correcting    0 (0.0% of stale)  csr kept   169  ssr framework  2293  via api  3210
+cdT     views  20736 stale  5251  self-correcting   21 (0.4% of stale)  csr kept   453  ssr framework  2481  via api  2296
+cdR     views  20736 stale  3727  self-correcting    0 (0.0% of stale)  csr kept   296  ssr framework  1592  via api  1839

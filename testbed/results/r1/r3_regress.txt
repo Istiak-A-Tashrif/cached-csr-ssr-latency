@@ -1,0 +1,8 @@
+revT    PASS  max |d stale| 0.0054 (csr-fettl-rdttl-tau1-a1.0)  max |d P(db)| 0.0042  max |d lat| 0.10%
+revR    PASS  max |d stale| 0.0042 (ssr-feoff-rdttl-tau20-a1.0)  max |d P(db)| 0.0006  max |d lat| 0.01%
+revB2T  PASS  max |d stale| 0.0028 (ssr-feoff-rdttl-tau5-a0.6-onoff|onoff)  max |d P(db)| 0.0052  max |d lat| 0.13%
+revB2R  PASS  max |d stale| 0.0014 (ssr-fettl-rdttl-tau5-a0.6-periodic|periodic)  max |d P(db)| 0.0029  max |d lat| 0.04%
+revHT   PASS  max |d stale| 0.0012 (ssr-fettl-rdpush-tau8-a0.8)  max |d P(db)| 0.0024  max |d lat| 0.05%
+revHR   PASS  max |d stale| 0.0012 (csr-feoff-rdttl-tau8-a0.8)  max |d P(db)| 0.0016  max |d lat| 0.04%
+revCCT  PASS  max |d stale| 0.0014 (ssr-feoff-rdttl-tau12-a0.7)  max |d P(db)| 0.0015  max |d lat| 0.03%
+revCCR  PASS  max |d stale| 0.0023 (csr-feoff-rdttl-tau12-a0.7)  max |d P(db)| 0.0016  max |d lat| 0.03%

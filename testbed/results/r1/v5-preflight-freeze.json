@@ -1,0 +1,25 @@
+{
+ "frozenAt": "2026-12-03T15:32:14+06:00",
+ "sha256": {
+  "protocol/PROTOCOL_V5.md": "e173d7d0837df3094fa2f3c6de16ccbeb35056e3cad503bd099be2329ec1c501",
+  "protocol/make_manifests_v5.py": "4e8f5a91b3379f5b69459aa6a67b86e8409a0139f808cf8b3229e8e88fb0d9f2",
+  "protocol/run_v5.sh": "50d3576ed36355e4f0f7e6bd99feb6baf4f2b5826cba84dfeaf58d760be207d8",
+  "protocol/freeze_v5.py": "247e9884a5607370d929f184dce2dab1dd00787d2588005b673930cc004e34f8",
+  "protocol/calibV5.json": "1d694958dd211bdeded083feba472b9a356fa52ad39e7e1df834c5b996c61442",
+  "protocol/v5Dev.json": "9087d5900230991ad74b34524dfe5a1cf7ee375477c3ce0211df177ddfa42195",
+  "protocol/v5PilotT.json": "952f3f71774008905ad1b915d64ba387de8a3d67c76e1e1dac6a573bbf0d8514",
+  "protocol/v5PilotR.json": "e8b8a4ef7c6bb40212c3ea9a0b35a764d630d3af9993f0c8c5dd752479ffd3b6",
+  "protocol/v5T.json": "eb90e5bcb3ab9db7bf68794423fb6dd0df2ed78baeda807f2274c95f0f263d7a",
+  "protocol/v5R.json": "3329492597e776e2b92142a225544ba714dcaec19dfd2e23a23859a96e2f8fd6",
+  "modelR3.py": "6eaec797a7ab2d25f7caf75b817fd3e0068dde19aea6c9dd4cc8588395258d9f",
+  "predict_runR3.py": "6f8421825922ead3fcff247bbbe84e374cd0c17304ae2419c656348c5086a16c",
+  "freezeR3.py": "c2e967bc3da312018b6ebc2ca1510a0fcac44f29f1afb487680cb0c6f4dcb881",
+  "evaluateR3.py": "acb50e2cde3b1927ae766548ad60f81e1dc039ab397f088c51b16a65790f922c",
+  "v5lib.py": "a4531ef7660c990913d41e406bcc69ee587a617890dbee16f48eafa0f46d09d5",
+  "staleness.py": "4fc5442edb21365792cc70d67ded3bb45277fde75b4b5d5c27cb59ff6f0f7689",
+  "writeproc.py": "abf9ab50ed24e95d93893823860b9fcc426fbbf62b778240993a1d9b39fafe1e",
+  "harness.mjs": "41389730161612ae2f175451df9689af1356d74d891af23e44802efaf1595149",
+  "client/runner.mjs": "e8d495c74d3736bb0573fba56ab2ff946f16d26438514f9b601c46b40b38914b",
+  "r1_r3_regress.py": "3557d467bf34632b52a2cd6357fc727420b303120f35c62edbe7bc104a140584"
+ }
+}

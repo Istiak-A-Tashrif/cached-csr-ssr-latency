@@ -201,6 +201,12 @@ function weightedSampler(w, rand) {
 }
 // Pages are drawn per step; consecutive duplicates are redrawn (a navigation
 // to the page already shown is not an action).
+// Protocol v5: think time after each view, exponential with mean `meanMs`, rounded to 1 ms; seeded.
+export function thinkTimes(users, meanMs, seed) {
+  const rand = rng(seed);
+  return users.map((seq) => seq.map(() => Math.round(-Math.log(1 - rand()) * meanMs)));
+}
+
 export function makeWorkload({ users, sessionLen, pages, alpha, seed, weights }) {
   const rand = rng(seed);
   const draw = weights ? weightedSampler(weights, rand) : zipfSampler(pages, alpha, rand);
@@ -545,13 +551,14 @@ if (cmd === "real8b" || cmd === "rep8b") {
       JSON.stringify({ ...run, stock0: stock0.stock, stock0At: stock0.at, t0, wallMs: Date.now() - t0, tcpPost: tcpRtt(), order: i }) + "\n");
     console.log(`[${i + 1}/${list.length}] ${runId} ${((Date.now() - t0) / 1000).toFixed(0)}s`);
   });
-} else if (cmd.startsWith("rev") || cmd.startsWith("cd")) {
+} else if (cmd.startsWith("rev") || cmd.startsWith("cd") || cmd === "calibV5" || /^v5(?:Dev|Pilot[TR]|[TR])$/.test(cmd)) {
   // TWEB revision (B1/B2/B4, catalogue): runs declared in a frozen manifest (protocol/<cmd>.json,
   // written by protocol/make_manifests.py before any run). Each run: rendering mode, browser/framework
   // layer (ttl | push | off) and Redis layer with one TTL tau for every TTL layer, Zipf alpha of the
   // declared sessions, added DB work d, and the write process. Predictions (modelR) BEFORE each run.
   const man = JSON.parse(fs.readFileSync(`${import.meta.dirname}/protocol/${cmd}.json`, "utf8"));
-  if (!man.pilot && !man.calibration && !fs.existsSync(`${import.meta.dirname}/results/${man.app === "conduit" ? "modelRC" : man.predictor === "predict_runR2.py" ? "modelR2" : "modelR"}.frozen.json`)) throw new Error("freeze the model first");
+  const frozenName = man.app === "conduit" ? "modelRC" : man.predictor === "predict_runR3.py" ? "modelR3" : man.predictor === "predict_runR2.py" ? "modelR2" : "modelR";
+  if (!man.pilot && !man.calibration && !fs.existsSync(`${import.meta.dirname}/results/${frozenName}.frozen.json`)) throw new Error("freeze the model first");
   const pages = man.pages ?? 8, limit = man.limit ?? 25;
   const conduit = man.app === "conduit";
   if (conduit !== (process.env.APP === "conduit")) throw new Error("set APP=conduit exactly for Conduit manifests");
@@ -560,13 +567,19 @@ if (cmd === "real8b" || cmd === "rep8b") {
   man.runs.forEach((c, i) => {
     if (done.has(c.runId)) return;   // RESUME: completed runs are kept; an interrupted run restarts from configuration
     const runId = c.runId;
-    const apiExtra = { ttl: c.rp === "ttl" ? c.tau : 3600, inv: c.rp === "push" ? "push" : "ttl", invNext: c.mode === "ssr" && c.fe === "push", dbDelayMs: c.d };
-    const webEnv = { NEXT_REVALIDATE: String(c.tau), TANSTACK_S: String(c.tau) };
+    // Protocol v5: per-layer TTLs S (browser), R (framework), T (Redis); earlier manifests tie all to tau.
+    const S = c.S ?? c.tau, Rv = c.R ?? c.tau, T = c.T ?? c.tau;
+    const apiExtra = { ttl: c.rp === "ttl" ? T : 3600, inv: c.rp === "push" ? "push" : "ttl", invNext: c.mode === "ssr" && c.fe === "push", dbDelayMs: c.d };
+    const webEnv = { NEXT_REVALIDATE: String(Rv), TANSTACK_S: String(S) };
     configure({ fe: c.fe, be: !!c.rp, net: { clientRtt: c.rtt, internalRtt: 0, rate: "10mbit" }, runId, warm: true, webEnv, apiExtra });
     const tcpPre = tcpRtt();
-    const users = makeWorkload({ users: 16, sessionLen: 12, pages, alpha: c.alpha, seed: c.seed * 1000 + 7, weights: man.weights });
-    const run = { runId, cmd, ...c, S: c.tau, T: c.tau, lam: c.proc.lam || null, pages, users, tcpPre, invNext: apiExtra.invNext, dbDelayMs: c.d };
-    if (!man.pilot && !(conduit && man.calibration)) {
+    const users = makeWorkload({ users: man.users ?? 16, sessionLen: man.sessionLen ?? 12, pages, alpha: c.alpha, seed: c.seed * 1000 + 7, weights: man.weights });
+    // Protocol v5: exponential think times (mean c.thinkMs) after every view, seeded by the run's seed.
+    const thinks = c.thinkMs ? thinkTimes(users, c.thinkMs, c.seed * 1000 + 11) : undefined;
+    const inter = c.slots ? { slots: c.slots, slotStagger: c.slotStagger ?? 0 } : {};
+    const run = { runId, cmd, ...c, S, R: Rv, T, lam: c.proc.lam || null, pages, users, tcpPre, invNext: apiExtra.invNext, dbDelayMs: c.d,
+                  ...(thinks ? { thinks } : {}), ...inter };
+    if (!man.pilot && !man.calibration) {
       const f = `${import.meta.dirname}/client/run-${runId}.json`;
       fs.writeFileSync(f, JSON.stringify(run));
       try {
@@ -578,7 +591,7 @@ if (cmd === "real8b" || cmd === "rep8b") {
     const stock0 = apiCall(`/__admin/stock?pages=${pages}`);
     if (c.proc.kind) apiCall("/__admin/writes", { ...c.proc, pages, seed: c.wseed });
     const t0 = Date.now();
-    try { runBrowser({ mode: c.mode, runId, out: `/results/${cmd}.jsonl`, users, limit, warm: true, snap: true }); }
+    try { runBrowser({ mode: c.mode, runId, out: `/results/${cmd}.jsonl`, users, limit, warm: true, snap: true, ...(thinks ? { thinks } : {}), ...inter }); }
     finally { apiCall("/__admin/writes", {}); }
     const { times, ...procLog } = c.proc;
     fs.appendFileSync(`${import.meta.dirname}/results/${cmd}-runs.jsonl`,

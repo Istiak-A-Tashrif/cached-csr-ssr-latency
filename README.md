@@ -6,6 +6,8 @@ Artifact for the paper *Predicting Latency and Freshness of Cached Client- and S
 
 It contains everything needed to rerun the experiments, re-score every test from its logs, and regenerate the paper's figures and tables.
 
+Version 1.4.0 accompanies the first-round revision. It adds the event-level simulator (`testbed/eventsim.py`), protocol v5 with model R3 (`testbed/protocol/PROTOCOL_V5.md`, `modelR3.py`, `predict_runR3.py`, `freezeR3.py`, `evaluateR3.py`) and the raw logs of its calibration, pilot, test and replication blocks (calibV5, v5PilotT/R, v5T, v5R). R3 was not accepted: its latency criteria failed in both final blocks, and every staleness, serving-layer and selection criterion passed (`testbed/results/v5T-evaluation.txt`, `v5R-evaluation.txt`). The retrospective analyses of the revision are `testbed/r1_*.py`, with outputs in `testbed/results/r1/`. The revised article is in `paper/`. The protocol's pre-run hash record is preserved as `testbed/protocol/FROZEN_V5.original.json`. The adjacent `FROZEN_V5.json` verifies the distributed files after sanitization.
+
 ## Contents
 
 | Path | What it is |

@@ -153,13 +153,30 @@ if (cfg.startAt) {
     fs.appendFileSync("/results/cpumarks.jsonl", JSON.stringify({ runId, at: Date.now(), usageUsec: usec, late: Math.max(0, -wait) }) + "\n");
   }
 }
-try {
-  for (let u = 0; u < users.length; u++) {
+// Protocol v5 (revision R1): think time, interleaved users, stale-on-screen.
+//   cfg.thinks[u][s]  ms to wait after view s of user u before the next action (after the last view: dwell)
+//   cfg.slots = K     users run in K concurrent slots; user u runs in slot u % K, slots one after another;
+//                     slot k starts cfg.slotStagger * k ms after the first
+// After each view, every later insertion of the same view's table (a background refetch replacing the data)
+// until the next action is recorded as `later` [{dom, wall, rows, resp}]. Without these options the runner
+// behaves exactly as before (sequential users, no waits).
+const sleepMs = (ms) => new Promise((r) => setTimeout(r, ms));
+const laterVis = (page, id, after) => page.evaluate(([id, after]) => (window.__vis || [])
+  .filter((e) => e.id === id && e.dom > after)
+  .map((e) => ({ dom: e.dom, wall: performance.timeOrigin + e.dom, rows: e.rows, resp: e.resp })), [id, after]);
+
+async function runUser(u) {
     const seq = users[u];
+    const thinks = cfg.thinks ? cfg.thinks[u] : null;
     const ctx = await browser.newContext(ctxOpts);
     const page = await newPage(ctx);
     const seen = new Set();
     let step = 0;
+    // v5: hold each view's record until the think time after it has passed, to add later replacements.
+    const settle = async (rec, id, dom, s) => {
+      if (thinks) { await sleepMs(thinks[s]); rec.later = await laterVis(page, id, dom); rec.thinkMs = thinks[s]; }
+      write(rec);
+    };
     try {
       // Initial load (hard navigation).
       const p0 = seq[0];
@@ -173,12 +190,12 @@ try {
         const c = (window.__commits || []).find((c) => c.id === id);
         return { ttfb: n.responseStart, fcp: fcp?.startTime ?? null, interactiveMs: c ? c.t : null };
       }, [`data-p${p0}-l${limit}`]);
-      write({
+      await settle({
         user: u, step: 0, aid: aid0, action: "initial", page: p0, revisit: false,
         latencyMs: v.frame, domMs: v.dom, etMs: v.et, ...init, ...(cfg.snap ? { rows: v.rows, wall: v.wall, resp: v.resp } : {}),
         tqRids: await tqSince(page, `p${p0}-l${limit}`, 0),
         res: cfg.resources ? await resources(page, 0) : undefined,
-      });
+      }, `data-p${p0}-l${limit}`, v.dom, 0);
       seen.add(p0);
 
       // Same-route navigations.
@@ -190,13 +207,13 @@ try {
           return performance.getEntriesByName(`nav-p${p}-l${l}`).at(-1).startTime;
         }, [p, limit, aid]);
         const nv = await visibleAfter(page, `data-p${p}-l${limit}`, markT);
-        write({
+        await settle({
           user: u, step, aid, action: "nav", page: p, revisit: seen.has(p),
           latencyMs: nv.frame - markT, domMs: nv.dom - markT, etMs: nv.et === null ? null : nv.et - markT,
           ...(cfg.snap ? { rows: nv.rows, wall: nv.wall, resp: nv.resp } : {}),
           tqRids: await tqSince(page, `p${p}-l${limit}`, markT),
           res: cfg.resources ? await resources(page, markT) : undefined,
-        });
+        }, `data-p${p}-l${limit}`, nv.dom, step);
         seen.add(p);
       }
     } catch (e) {
@@ -206,6 +223,17 @@ try {
       });
     }
     await ctx.close();
+}
+
+try {
+  if (cfg.slots && cfg.slots > 1) {
+    const K = cfg.slots;
+    await Promise.all(Array.from({ length: K }, async (_, k) => {
+      await sleepMs(k * (cfg.slotStagger || 0));
+      for (let u = k; u < users.length; u += K) await runUser(u);
+    }));
+  } else {
+    for (let u = 0; u < users.length; u++) await runUser(u);
   }
 } finally {
   await browser.close();

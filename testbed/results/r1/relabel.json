@@ -1,0 +1,16 @@
+{
+ "revT": {
+  "affected_views": 165,
+  "scored_views": 41456,
+  "brier_published": 0.0649,
+  "brier_corrected": 0.05693975299112312,
+  "mean_pred_tq_hit_on_affected": 1.0
+ },
+ "cdT": {
+  "affected_views": 62,
+  "scored_views": 20734,
+  "brier_published": 0.0485,
+  "brier_corrected": 0.04251948490402238,
+  "mean_pred_tq_hit_on_affected": 1.0
+ }
+}

@@ -1,0 +1,73 @@
+v5T: 120 runs, 23040 views, 0 excluded runs, 0 unclassified
+  all eps 0.05: oracle ssr-fepush-rdpush-a0.9
+     selector                 ssr-fepush-rdpush-a0.9             regret +0.0%
+     tuning                   ssr-fepush-rdpush-a0.9             regret +0.0%
+     long_ttl                 ssr-fettl-rdttl-R60-T60-a0.9       VIOLATES +0.850 (confirmed)
+     tanstack_default         csr-fettl-rdoff-S0-a0.9            VIOLATES +0.341 (confirmed)
+     ssr_nocache_next_default ssr-feoff-rdoff-a0.9               regret +7.9%
+     csr_nocache              csr-feoff-rdoff-a0.9               regret +40.6%
+  all eps 0.1: oracle ssr-fepush-rdpush-a0.9
+     selector                 ssr-fepush-rdpush-a0.9             regret +0.0%
+     tuning                   ssr-fepush-rdpush-a0.9             regret +0.0%
+     long_ttl                 ssr-fettl-rdttl-R60-T60-a0.9       VIOLATES +0.800 (confirmed)
+     tanstack_default         csr-fettl-rdoff-S0-a0.9            VIOLATES +0.291 (confirmed)
+     ssr_nocache_next_default ssr-feoff-rdoff-a0.9               regret +7.9%
+     csr_nocache              csr-feoff-rdoff-a0.9               regret +40.6%
+  all eps 0.25: oracle ssr-fepush-rdpush-a0.9
+     selector                 ssr-fepush-rdpush-a0.9             regret +0.0%
+     tuning                   ssr-fepush-rdpush-a0.9             regret +0.0%
+     long_ttl                 ssr-fettl-rdttl-R60-T60-a0.9       VIOLATES +0.650 (confirmed)
+     tanstack_default         csr-fettl-rdoff-S0-a0.9            VIOLATES +0.141 (confirmed)
+     ssr_nocache_next_default ssr-feoff-rdoff-a0.9               regret +7.9%
+     csr_nocache              csr-feoff-rdoff-a0.9               regret +40.6%
+  all eps 0.5: oracle csr-fettl-rdpush-S2-a0.9
+     selector                 ssr-fepush-rdttl-T10-a0.9          regret +6.3%
+     tuning                   csr-fettl-rdpush-S2-a0.9           regret +0.0%
+     long_ttl                 ssr-fettl-rdttl-R60-T60-a0.9       VIOLATES +0.400 (confirmed)
+     tanstack_default         csr-fettl-rdoff-S0-a0.9            regret +5.1%
+     ssr_nocache_next_default ssr-feoff-rdoff-a0.9               regret +20.0%
+     csr_nocache              csr-feoff-rdoff-a0.9               regret +56.4%
+  ttl_only eps 0.05: oracle ssr-feoff-rdoff-a0.9
+     selector                 ssr-feoff-rdoff-a0.9               regret +0.0%
+     tuning                   ssr-feoff-rdoff-a0.9               regret +0.0%
+     long_ttl                 ssr-fettl-rdttl-R60-T60-a0.9       VIOLATES +0.850 (confirmed)
+     tanstack_default         csr-fettl-rdoff-S0-a0.9            VIOLATES +0.341 (confirmed)
+     ssr_nocache_next_default ssr-feoff-rdoff-a0.9               regret +0.0%
+     csr_nocache              csr-feoff-rdoff-a0.9               regret +30.3%
+  ttl_only eps 0.1: oracle ssr-feoff-rdoff-a0.9
+     selector                 ssr-feoff-rdoff-a0.9               regret +0.0%
+     tuning                   ssr-feoff-rdoff-a0.9               regret +0.0%
+     long_ttl                 ssr-fettl-rdttl-R60-T60-a0.9       VIOLATES +0.800 (confirmed)
+     tanstack_default         csr-fettl-rdoff-S0-a0.9            VIOLATES +0.291 (confirmed)
+     ssr_nocache_next_default ssr-feoff-rdoff-a0.9               regret +0.0%
+     csr_nocache              csr-feoff-rdoff-a0.9               regret +30.3%
+  ttl_only eps 0.25: oracle ssr-feoff-rdoff-a0.9
+     selector                 ssr-feoff-rdoff-a0.9               regret +0.0%
+     tuning                   ssr-feoff-rdoff-a0.9               regret +0.0%
+     long_ttl                 ssr-fettl-rdttl-R60-T60-a0.9       VIOLATES +0.650 (confirmed)
+     tanstack_default         csr-fettl-rdoff-S0-a0.9            VIOLATES +0.141 (confirmed)
+     ssr_nocache_next_default ssr-feoff-rdoff-a0.9               regret +0.0%
+     csr_nocache              csr-feoff-rdoff-a0.9               regret +30.3%
+  ttl_only eps 0.5: oracle csr-fettl-rdoff-S2-a0.9
+     selector                 ssr-feoff-rdttl-T10-a0.9           regret +2.5%
+     tuning                   csr-fettl-rdoff-S2-a0.9            regret +0.0%
+     long_ttl                 ssr-fettl-rdttl-R60-T60-a0.9       VIOLATES +0.400 (confirmed)
+     tanstack_default         csr-fettl-rdoff-S0-a0.9            regret +0.3%
+     ssr_nocache_next_default ssr-feoff-rdoff-a0.9               regret +14.5%
+     csr_nocache              csr-feoff-rdoff-a0.9               regret +49.2%
+  on-screen stale share: MAE 0.0102, worst 0.0365 over 30 cells (reported, not gated)
+  views whose request interval overlapped another user's: 27.8% (reported, not gated)
+PASS  W1 pooled MAE <= 0.03: 0.0094
+PASS  W2 every cell within 0.05: max 0.0353 (ssr-feoff-rdttl-T10-a0.9)
+PASS  W3 orderings: 361/361
+PASS  W4 oracle integrity: ahead 0, runs without writes 0, excluded 0/120, purge lag p99 6 ms
+PASS  W5 predictions before runs: 120/120
+FAIL  L1 mean latency error <= 3%: 6.10% over 60 (cell, action)
+FAIL  L2 every (cell, action) within max(5%, 10 ms): max 12.99%; failing [('csr-feoff-rdoff-a0.9', 'nav'), ('csr-feoff-rdpush-a0.9', 'nav'), ('csr-feoff-rdttl-T10-a0.9', 'nav'), ('csr-feoff-rdttl-T60-a0.9', 'nav'), ('csr-fettl-rdoff-S0-a0.9', 'nav'), ('csr-fettl-rdoff-S10-a0.9', 'nav')]
+PASS  O1 outcome calibration (deciles, n >= 100) within 0.05: 0: n=622 pred 0.038 obs 0.084; 1: n=350 pred 0.151 obs 0.166; 2: n=310 pred 0.253 obs 0.242; 3: n=354 pred 0.350 obs 0.331; 4: n=339 pred 0.454 obs 0.478; 5: n=381 pred 0.547 obs 0.535; 6: n=399 pred 0.649 obs 0.617; 7: n=289 pred 0.744 obs 0.716; 8: n=477 pred 0.853 obs 0.857; 9: n=962 pred 0.965 obs 0.966
+PASS  O1' noise-aware calibration: 0: +0.046 (tol 0.050); 1: +0.015 (tol 0.050); 2: -0.011 (tol 0.050); 3: -0.019 (tol 0.050); 4: +0.024 (tol 0.050); 5: -0.011 (tol 0.051); 6: -0.032 (tol 0.050); 7: -0.028 (tol 0.050); 8: +0.004 (tol 0.050); 9: +0.000 (tol 0.050)
+PASS  O2 Brier skill > 0: Brier 0.0963 ref 0.3447 skill +0.720; top-1 0.933 over 23040 views
+PASS  O3 Brier - expected Brier <= 0.03: +0.0276
+PASS  B4a mean selector regret <= 5%: mean 1.10% over 8 feasible decisions, worst 6.33%; 0 violations
+PASS  B4b no confirmed constraint violation: 0 confirmed
+NOT ACCEPTED

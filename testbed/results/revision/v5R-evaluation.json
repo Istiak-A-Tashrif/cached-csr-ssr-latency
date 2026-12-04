@@ -1,0 +1,966 @@
+{
+ "tag": "v5R",
+ "stale": {
+  "csr-feoff-rdttl-T10-a0.5": [
+   0.2578125,
+   0.2649720052083334
+  ],
+  "ssr-feoff-rdpush-a0.5": [
+   0.013020833333333334,
+   0.00868880208333334
+  ],
+  "ssr-fettl-rdttl-R2-T10-a0.5": [
+   0.7044270833333334,
+   0.7008470052083337
+  ],
+  "csr-fettl-rdttl-S2-T10-a0.5": [
+   0.5416666666666666,
+   0.5382773437500002
+  ],
+  "csr-fettl-rdoff-S10-a0.5": [
+   0.3958333333333333,
+   0.3992493489583337
+  ],
+  "csr-feoff-rdpush-a0.5": [
+   0.0013020833333333333,
+   0.008735677083333341
+  ],
+  "csr-fettl-rdoff-S0-a0.5": [
+   0.3736979166666667,
+   0.39418880208333357
+  ],
+  "ssr-fettl-rdoff-R2-a0.5": [
+   0.6419270833333334,
+   0.6093411458333335
+  ],
+  "csr-fettl-rdpush-S10-a0.5": [
+   0.3997395833333333,
+   0.39969596354166687
+  ],
+  "ssr-feoff-rdttl-T60-a0.5": [
+   0.77734375,
+   0.7541738281250002
+  ],
+  "ssr-fettl-rdoff-R10-a0.5": [
+   0.6705729166666666,
+   0.6905761718750005
+  ],
+  "csr-fettl-rdttl-S10-T60-a0.5": [
+   0.8229166666666666,
+   0.8140410156250001
+  ],
+  "ssr-fettl-rdttl-R2-T60-a0.5": [
+   0.875,
+   0.8733183593750002
+  ],
+  "ssr-feoff-rdttl-T10-a0.5": [
+   0.2825520833333333,
+   0.2643658854166668
+  ],
+  "ssr-feoff-rdoff-a0.5": [
+   0.009114583333333334,
+   0.008537109375000006
+  ],
+  "csr-fettl-rdttl-S2-T60-a0.5": [
+   0.83203125,
+   0.8151093750000001
+  ],
+  "csr-fettl-rdpush-S2-a0.5": [
+   0.37890625,
+   0.3946582031250003
+  ],
+  "csr-feoff-rdttl-T60-a0.5": [
+   0.7643229166666666,
+   0.7533964843750002
+  ],
+  "csr-fettl-rdoff-S2-a0.5": [
+   0.375,
+   0.3943665364583336
+  ],
+  "ssr-fepush-rdttl-T60-a0.5": [
+   0.7747395833333334,
+   0.7613802083333336
+  ],
+  "ssr-fettl-rdttl-R10-T10-a0.5": [
+   0.6979166666666666,
+   0.6986171875000003
+  ],
+  "ssr-fettl-rdpush-R2-a0.5": [
+   0.6067708333333334,
+   0.6099029947916669
+  ],
+  "ssr-fettl-rdpush-R10-a0.5": [
+   0.7057291666666666,
+   0.6910078125000002
+  ],
+  "ssr-fepush-rdoff-a0.5": [
+   0.010416666666666666,
+   0.008629557291666673
+  ],
+  "ssr-fettl-rdttl-R60-T60-a0.5": [
+   0.87890625,
+   0.8728242187500003
+  ],
+  "ssr-fettl-rdttl-R10-T60-a0.5": [
+   0.8880208333333334,
+   0.8752975260416669
+  ],
+  "csr-feoff-rdoff-a0.5": [
+   0.009114583333333334,
+   0.008525390625000006
+  ],
+  "ssr-fepush-rdpush-a0.5": [
+   0.010416666666666666,
+   0.008542968750000006
+  ],
+  "ssr-fepush-rdttl-T10-a0.5": [
+   0.3203125,
+   0.2990527343750001
+  ],
+  "csr-fettl-rdttl-S10-T10-a0.5": [
+   0.53125,
+   0.5374524739583336
+  ]
+ },
+ "on_screen": {
+  "csr-feoff-rdttl-T10-a0.5": [
+   0.4609325911864542,
+   0.4581565482030706
+  ],
+  "ssr-feoff-rdpush-a0.5": [
+   0.27499069372651064,
+   0.2685595190798462
+  ],
+  "ssr-fettl-rdttl-R2-T10-a0.5": [
+   0.8012694868801603,
+   0.7776425123594772
+  ],
+  "csr-fettl-rdttl-S2-T10-a0.5": [
+   0.5058895976232292,
+   0.48164670059122316
+  ],
+  "csr-fettl-rdoff-S10-a0.5": [
+   0.3630194518041055,
+   0.351363650066758
+  ],
+  "csr-feoff-rdpush-a0.5": [
+   0.2677727697393156,
+   0.2683799407011247
+  ],
+  "csr-fettl-rdoff-S0-a0.5": [
+   0.2904762530021292,
+   0.3001495638187553
+  ],
+  "ssr-fettl-rdoff-R2-a0.5": [
+   0.7427057982549916,
+   0.7105168766517567
+  ],
+  "csr-fettl-rdpush-S10-a0.5": [
+   0.35358517116858434,
+   0.3503532711239912
+  ],
+  "ssr-feoff-rdttl-T60-a0.5": [
+   0.8375311958942965,
+   0.817886693857278
+  ],
+  "ssr-fettl-rdoff-R10-a0.5": [
+   0.7426190563118366,
+   0.7703300541915277
+  ],
+  "csr-fettl-rdttl-S10-T60-a0.5": [
+   0.828661665079132,
+   0.826915976194911
+  ],
+  "ssr-fettl-rdttl-R2-T60-a0.5": [
+   0.9087064547813809,
+   0.9054014977403029
+  ],
+  "ssr-feoff-rdttl-T10-a0.5": [
+   0.47446157224818747,
+   0.45772931550692875
+  ],
+  "ssr-feoff-rdoff-a0.5": [
+   0.2594694336574682,
+   0.2681495731041072
+  ],
+  "csr-fettl-rdttl-S2-T60-a0.5": [
+   0.837012906179589,
+   0.8233439491393616
+  ],
+  "csr-fettl-rdpush-S2-a0.5": [
+   0.314143911513995,
+   0.30069000505322585
+  ],
+  "csr-feoff-rdttl-T60-a0.5": [
+   0.8225408153991478,
+   0.8170997154072641
+  ],
+  "csr-fettl-rdoff-S2-a0.5": [
+   0.27846583958972376,
+   0.3021949409913991
+  ],
+  "ssr-fepush-rdttl-T60-a0.5": [
+   0.8336672970633102,
+   0.8235740637076472
+  ],
+  "ssr-fettl-rdttl-R10-T10-a0.5": [
+   0.7809926643006042,
+   0.7761606471321845
+  ],
+  "ssr-fettl-rdpush-R2-a0.5": [
+   0.7256153275705619,
+   0.7109391930251255
+  ],
+  "ssr-fettl-rdpush-R10-a0.5": [
+   0.7747294594856912,
+   0.7705251256746186
+  ],
+  "ssr-fepush-rdoff-a0.5": [
+   0.25198688459818286,
+   0.2681807998459772
+  ],
+  "ssr-fettl-rdttl-R60-T60-a0.5": [
+   0.916579738681875,
+   0.9048389686860516
+  ],
+  "ssr-fettl-rdttl-R10-T60-a0.5": [
+   0.9215813429285745,
+   0.906921354756568
+  ],
+  "csr-feoff-rdoff-a0.5": [
+   0.28910982300246957,
+   0.2682195438266135
+  ],
+  "ssr-fepush-rdpush-a0.5": [
+   0.263046192470718,
+   0.2680374559541287
+  ],
+  "ssr-fepush-rdttl-T10-a0.5": [
+   0.5085723733001029,
+   0.4834650495443335
+  ],
+  "csr-fettl-rdttl-S10-T10-a0.5": [
+   0.4968090045414628,
+   0.4946072949490558
+  ]
+ },
+ "latency": {
+  "csr-feoff-rdttl-T10-a0.5|initial": [
+   692.4937500008382,
+   699.8061674532838
+  ],
+  "csr-feoff-rdttl-T10-a0.5|nav": [
+   123.9278409091798,
+   102.32690676984052
+  ],
+  "ssr-feoff-rdpush-a0.5|initial": [
+   195.53124999953434,
+   194.73577535763377
+  ],
+  "ssr-feoff-rdpush-a0.5|nav": [
+   129.3230113638565,
+   105.23332438264335
+  ],
+  "ssr-fettl-rdttl-R2-T10-a0.5|initial": [
+   182.94218749925494,
+   187.77150851692448
+  ],
+  "ssr-fettl-rdttl-R2-T10-a0.5|nav": [
+   112.3159090908964,
+   92.76742273962545
+  ],
+  "csr-fettl-rdttl-S2-T10-a0.5|initial": [
+   686.5109374998137,
+   699.4741052985094
+  ],
+  "csr-fettl-rdttl-S2-T10-a0.5|nav": [
+   70.51349431788549,
+   58.88886635404431
+  ],
+  "csr-fettl-rdoff-S10-a0.5|initial": [
+   703.6499999999069,
+   714.9329354311589
+  ],
+  "csr-fettl-rdoff-S10-a0.5|nav": [
+   78.28238636375913,
+   64.49100504891909
+  ],
+  "csr-feoff-rdpush-a0.5|initial": [
+   699.9812500004191,
+   698.9199692381706
+  ],
+  "csr-feoff-rdpush-a0.5|nav": [
+   128.82855113602074,
+   104.7769620040299
+  ],
+  "csr-fettl-rdoff-S0-a0.5|initial": [
+   708.9046875000931,
+   708.9664782271052
+  ],
+  "csr-fettl-rdoff-S0-a0.5|nav": [
+   77.6795454538766,
+   64.0598548725675
+  ],
+  "ssr-fettl-rdoff-R2-a0.5|initial": [
+   181.41250000079162,
+   186.85016806367966
+  ],
+  "ssr-fettl-rdoff-R2-a0.5|nav": [
+   111.84673295440999,
+   91.96717440846281
+  ],
+  "csr-fettl-rdpush-S10-a0.5|initial": [
+   696.9203125000931,
+   698.3171705474846
+  ],
+  "csr-fettl-rdpush-S10-a0.5|nav": [
+   74.47784090867604,
+   60.47699906273988
+  ],
+  "ssr-feoff-rdttl-T60-a0.5|initial": [
+   185.56406250037253,
+   187.8203332933205
+  ],
+  "ssr-feoff-rdttl-T60-a0.5|nav": [
+   116.55511363604191,
+   95.37151014855455
+  ],
+  "ssr-fettl-rdoff-R10-a0.5|initial": [
+   183.57499999995343,
+   188.02128738408805
+  ],
+  "ssr-fettl-rdoff-R10-a0.5|nav": [
+   112.01818181815642,
+   92.5608361573659
+  ],
+  "csr-fettl-rdttl-S10-T60-a0.5|initial": [
+   679.4328125005122,
+   696.332510001405
+  ],
+  "csr-fettl-rdttl-S10-T60-a0.5|nav": [
+   67.2674715907567,
+   55.910735503141886
+  ],
+  "ssr-fettl-rdttl-R2-T60-a0.5|initial": [
+   184.18593749939464,
+   185.4840882272756
+  ],
+  "ssr-fettl-rdttl-R2-T60-a0.5|nav": [
+   112.72926136375067,
+   91.60787607987776
+  ],
+  "ssr-feoff-rdttl-T10-a0.5|initial": [
+   193.24843750032596,
+   194.63248738463705
+  ],
+  "ssr-feoff-rdttl-T10-a0.5|nav": [
+   126.36008522687057,
+   103.41664556285964
+  ],
+  "ssr-feoff-rdoff-a0.5|initial": [
+   207.29062499967404,
+   205.01647068756034
+  ],
+  "ssr-feoff-rdoff-a0.5|nav": [
+   138.86377840946344,
+   113.67011934806051
+  ],
+  "csr-fettl-rdttl-S2-T60-a0.5|initial": [
+   687.3249999987893,
+   690.2291177139996
+  ],
+  "csr-fettl-rdttl-S2-T60-a0.5|nav": [
+   66.32144886348397,
+   55.44360445326749
+  ],
+  "csr-fettl-rdpush-S2-a0.5|initial": [
+   694.2250000010245,
+   708.1069274908125
+  ],
+  "csr-fettl-rdpush-S2-a0.5|nav": [
+   72.67002840915865,
+   60.9665265524377
+  ],
+  "csr-feoff-rdttl-T60-a0.5|initial": [
+   681.7406249993946,
+   692.9482572266564
+  ],
+  "csr-feoff-rdttl-T60-a0.5|nav": [
+   114.44815340877341,
+   95.02438017802969
+  ],
+  "csr-fettl-rdoff-S2-a0.5|initial": [
+   708.5218750005588,
+   715.2654920621999
+  ],
+  "csr-fettl-rdoff-S2-a0.5|nav": [
+   76.69431818177162,
+   64.49094546133152
+  ],
+  "ssr-fepush-rdttl-T60-a0.5|initial": [
+   187.1546875005588,
+   187.91116281828772
+  ],
+  "ssr-fepush-rdttl-T60-a0.5|nav": [
+   116.43039772731505,
+   94.65071701611323
+  ],
+  "ssr-fettl-rdttl-R10-T10-a0.5|initial": [
+   182.72499999962747,
+   185.09537628262868
+  ],
+  "ssr-fettl-rdttl-R10-T10-a0.5|nav": [
+   112.51633522731505,
+   91.41084384805944
+  ],
+  "ssr-fettl-rdpush-R2-a0.5|initial": [
+   182.82656250032596,
+   185.96867287487493
+  ],
+  "ssr-fettl-rdpush-R2-a0.5|nav": [
+   112.33551136380993,
+   91.81261227523798
+  ],
+  "ssr-fettl-rdpush-R10-a0.5|initial": [
+   182.6468750005588,
+   186.25523160365515
+  ],
+  "ssr-fettl-rdpush-R10-a0.5|nav": [
+   111.85184659131549,
+   91.98509932328798
+  ],
+  "ssr-fepush-rdoff-a0.5|initial": [
+   191.18906249967404,
+   195.23650063133027
+  ],
+  "ssr-fepush-rdoff-a0.5|nav": [
+   129.57230113628745,
+   104.45572001173723
+  ],
+  "ssr-fettl-rdttl-R60-T60-a0.5|initial": [
+   183.5828124990221,
+   188.28480762331833
+  ],
+  "ssr-fettl-rdttl-R60-T60-a0.5|nav": [
+   113.74786931805482,
+   93.0275688095258
+  ],
+  "ssr-fettl-rdttl-R10-T60-a0.5|initial": [
+   183.77656249864958,
+   186.21666073834018
+  ],
+  "ssr-fettl-rdttl-R10-T60-a0.5|nav": [
+   112.0106534089639,
+   91.97923801094267
+  ],
+  "csr-feoff-rdoff-a0.5|initial": [
+   705.6015624997672,
+   707.5971273934036
+  ],
+  "csr-feoff-rdoff-a0.5|nav": [
+   137.10326704526827,
+   111.93486820465496
+  ],
+  "ssr-fepush-rdpush-a0.5|initial": [
+   196.5156249993015,
+   195.4386590470672
+  ],
+  "ssr-fepush-rdpush-a0.5|nav": [
+   128.7670454545878,
+   104.82723243488294
+  ],
+  "ssr-fepush-rdttl-T10-a0.5|initial": [
+   192.79843749920838,
+   192.43964483058528
+  ],
+  "ssr-fepush-rdttl-T10-a0.5|nav": [
+   123.7957386361562,
+   101.07491073102678
+  ],
+  "csr-fettl-rdttl-S10-T10-a0.5|initial": [
+   693.115624998929,
+   706.5947296338346
+  ],
+  "csr-fettl-rdttl-S10-T10-a0.5|nav": [
+   71.74048295445655,
+   59.431987116691886
+  ]
+ },
+ "outcome_calibration": {
+  "0": [
+   648,
+   0.033629629629629634,
+   0.06018518518518518
+  ],
+  "1": [
+   290,
+   0.14989310344827605,
+   0.13793103448275862
+  ],
+  "2": [
+   298,
+   0.25122483221476527,
+   0.2550335570469799
+  ],
+  "3": [
+   298,
+   0.349765100671141,
+   0.3053691275167785
+  ],
+  "4": [
+   294,
+   0.448823129251701,
+   0.445578231292517
+  ],
+  "5": [
+   377,
+   0.5506870026525202,
+   0.5702917771883289
+  ],
+  "6": [
+   430,
+   0.6489976744186061,
+   0.6372093023255814
+  ],
+  "7": [
+   375,
+   0.7501173333333349,
+   0.7413333333333333
+  ],
+  "8": [
+   602,
+   0.8548820598006642,
+   0.8521594684385382
+  ],
+  "9": [
+   1100,
+   0.962834545454547,
+   0.9554545454545454
+  ]
+ },
+ "selection": {
+  "all|0.05": {
+   "oracle": "ssr-fepush-rdpush-a0.5",
+   "selector": {
+    "pick": "ssr-fepush-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0021893072677295123
+   },
+   "tuning": {
+    "pick": "ssr-fepush-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0021893072677295123
+   },
+   "long_ttl": {
+    "pick": "ssr-fettl-rdttl-R60-T60-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.8289062499999998,
+    "regret": null
+   },
+   "tanstack_default": {
+    "pick": "csr-fettl-rdoff-S0-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.32369791666666664,
+    "regret": null
+   },
+   "ssr_nocache_next_default": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.07553788179927601
+   },
+   "csr_nocache": {
+    "pick": "csr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.37247478905999715
+   }
+  },
+  "all|0.1": {
+   "oracle": "ssr-fepush-rdpush-a0.5",
+   "selector": {
+    "pick": "ssr-fepush-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0021893072677295123
+   },
+   "tuning": {
+    "pick": "ssr-fepush-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0021893072677295123
+   },
+   "long_ttl": {
+    "pick": "ssr-fettl-rdttl-R60-T60-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.7789062499999999,
+    "regret": null
+   },
+   "tanstack_default": {
+    "pick": "csr-fettl-rdoff-S0-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.27369791666666665,
+    "regret": null
+   },
+   "ssr_nocache_next_default": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.07553788179927601
+   },
+   "csr_nocache": {
+    "pick": "csr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.37247478905999715
+   }
+  },
+  "all|0.25": {
+   "oracle": "ssr-fepush-rdpush-a0.5",
+   "selector": {
+    "pick": "ssr-fepush-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0021893072677295123
+   },
+   "tuning": {
+    "pick": "ssr-feoff-rdttl-T10-a0.5",
+    "violation": true,
+    "confirmed_violation": false,
+    "excess": 0.032552083333333315,
+    "regret": null
+   },
+   "long_ttl": {
+    "pick": "ssr-fettl-rdttl-R60-T60-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.6289062499999999,
+    "regret": null
+   },
+   "tanstack_default": {
+    "pick": "csr-fettl-rdoff-S0-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.12369791666666663,
+    "regret": null
+   },
+   "ssr_nocache_next_default": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.07553788179927601
+   },
+   "csr_nocache": {
+    "pick": "csr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.37247478905999715
+   }
+  },
+  "all|0.5": {
+   "oracle": "csr-fettl-rdpush-S2-a0.5",
+   "selector": {
+    "pick": "ssr-fepush-rdttl-T10-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.04081175769965118
+   },
+   "tuning": {
+    "pick": "csr-fettl-rdpush-S10-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.015118720449072925
+   },
+   "long_ttl": {
+    "pick": "ssr-fettl-rdttl-R60-T60-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.3789062499999999,
+    "regret": null
+   },
+   "tanstack_default": {
+    "pick": "csr-fettl-rdoff-S0-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.046722411624389386
+   },
+   "ssr_nocache_next_default": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.16148743436935292
+   },
+   "csr_nocache": {
+    "pick": "csr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.482153486602547
+   }
+  },
+  "ttl_only|0.05": {
+   "oracle": "ssr-feoff-rdoff-a0.5",
+   "selector": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0
+   },
+   "tuning": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0
+   },
+   "long_ttl": {
+    "pick": "ssr-fettl-rdttl-R60-T60-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.8289062499999998,
+    "regret": null
+   },
+   "tanstack_default": {
+    "pick": "csr-fettl-rdoff-S0-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.32369791666666664,
+    "regret": null
+   },
+   "ssr_nocache_next_default": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0
+   },
+   "csr_nocache": {
+    "pick": "csr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.276082239673393
+   }
+  },
+  "ttl_only|0.1": {
+   "oracle": "ssr-feoff-rdoff-a0.5",
+   "selector": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0
+   },
+   "tuning": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0
+   },
+   "long_ttl": {
+    "pick": "ssr-fettl-rdttl-R60-T60-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.7789062499999999,
+    "regret": null
+   },
+   "tanstack_default": {
+    "pick": "csr-fettl-rdoff-S0-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.27369791666666665,
+    "regret": null
+   },
+   "ssr_nocache_next_default": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0
+   },
+   "csr_nocache": {
+    "pick": "csr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.276082239673393
+   }
+  },
+  "ttl_only|0.25": {
+   "oracle": "ssr-feoff-rdoff-a0.5",
+   "selector": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0
+   },
+   "tuning": {
+    "pick": "ssr-feoff-rdttl-T10-a0.5",
+    "violation": true,
+    "confirmed_violation": false,
+    "excess": 0.032552083333333315,
+    "regret": null
+   },
+   "long_ttl": {
+    "pick": "ssr-fettl-rdttl-R60-T60-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.6289062499999999,
+    "regret": null
+   },
+   "tanstack_default": {
+    "pick": "csr-fettl-rdoff-S0-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.12369791666666663,
+    "regret": null
+   },
+   "ssr_nocache_next_default": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0
+   },
+   "csr_nocache": {
+    "pick": "csr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.276082239673393
+   }
+  },
+  "ttl_only|0.5": {
+   "oracle": "csr-fettl-rdoff-S2-a0.5",
+   "selector": {
+    "pick": "ssr-feoff-rdttl-T10-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.020004389044040383
+   },
+   "tuning": {
+    "pick": "csr-fettl-rdoff-S0-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0072288404614949935
+   },
+   "long_ttl": {
+    "pick": "ssr-fettl-rdttl-R60-T60-a0.5",
+    "violation": true,
+    "confirmed_violation": true,
+    "excess": 0.3789062499999999,
+    "regret": null
+   },
+   "tanstack_default": {
+    "pick": "csr-fettl-rdoff-S0-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.0072288404614949935
+   },
+   "ssr_nocache_next_default": {
+    "pick": "ssr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.1176636983581149
+   },
+   "csr_nocache": {
+    "pick": "csr-feoff-rdoff-a0.5",
+    "violation": false,
+    "confirmed_violation": false,
+    "excess": 0.0,
+    "regret": 0.42623079540247083
+   }
+  }
+ },
+ "on_screen_mae": 0.012604558985815632,
+ "on_screen_max": 0.03218892160323494,
+ "overlap_share": 0.16566840277777778,
+ "unclassified": 0,
+ "criteria": {
+  "W1 pooled MAE <= 0.03": [
+   true,
+   "0.0100"
+  ],
+  "W2 every cell within 0.05": [
+   true,
+   "max 0.0326 (ssr-fettl-rdoff-R2-a0.5)"
+  ],
+  "W3 orderings": [
+   true,
+   "392/392"
+  ],
+  "W4 oracle integrity": [
+   true,
+   "ahead 0, runs without writes 0, excluded 0/120, purge lag p99 7 ms"
+  ],
+  "W5 predictions before runs": [
+   true,
+   "120/120"
+  ],
+  "L1 mean latency error <= 3%": [
+   false,
+   "9.56% over 60 (cell, action)"
+  ],
+  "L2 every (cell, action) within max(5%, 10 ms)": [
+   false,
+   "max 19.38%; failing [('csr-feoff-rdoff-a0.5', 'nav'), ('csr-feoff-rdpush-a0.5', 'nav'), ('csr-feoff-rdttl-T10-a0.5', 'nav'), ('csr-feoff-rdttl-T60-a0.5', 'nav'), ('csr-fettl-rdoff-S0-a0.5', 'nav'), ('csr-fettl-rdoff-S10-a0.5', 'nav')]"
+  ],
+  "O1 outcome calibration (deciles, n >= 100) within 0.05": [
+   true,
+   "0: n=648 pred 0.034 obs 0.060; 1: n=290 pred 0.150 obs 0.138; 2: n=298 pred 0.251 obs 0.255; 3: n=298 pred 0.350 obs 0.305; 4: n=294 pred 0.449 obs 0.446; 5: n=377 pred 0.551 obs 0.570; 6: n=430 pred 0.649 obs 0.637; 7: n=375 pred 0.750 obs 0.741; 8: n=602 pred 0.855 obs 0.852; 9: n=1100 pred 0.963 obs 0.955"
+  ],
+  "O1' noise-aware calibration": [
+   true,
+   "0: +0.027 (tol 0.050); 1: -0.012 (tol 0.050); 2: +0.004 (tol 0.050); 3: -0.044 (tol 0.052); 4: -0.003 (tol 0.050); 5: +0.020 (tol 0.050); 6: -0.012 (tol 0.050); 7: -0.009 (tol 0.050); 8: -0.003 (tol 0.050); 9: -0.007 (tol 0.050)"
+  ],
+  "O2 Brier skill > 0": [
+   true,
+   "Brier 0.0853 ref 0.3606 skill +0.764; top-1 0.941 over 23040 views"
+  ],
+  "O3 Brier - expected Brier <= 0.03": [
+   true,
+   "+0.0171"
+  ],
+  "B4a mean selector regret <= 5%": [
+   true,
+   "mean 0.84% over 8 feasible decisions, worst 4.08%; 0 violations"
+  ],
+  "B4b no confirmed constraint violation": [
+   true,
+   "0 confirmed"
+  ]
+ },
+ "accepted": false,
+ "excluded_runs": [],
+ "missing_runs": [],
+ "incomplete_runs": [],
+ "missing_cells": []
+}

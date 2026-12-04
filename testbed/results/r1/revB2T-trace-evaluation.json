@@ -1,0 +1,144 @@
+{
+ "tag": "revB2T",
+ "stale": {
+  "csr-fettl-rdpush-tau5-a0.6-trace": [
+   0.07552083333333333,
+   0.09054427110277408
+  ],
+  "ssr-fettl-rdttl-tau5-a0.6-trace": [
+   0.52734375,
+   0.5769916749223005
+  ],
+  "ssr-feoff-rdttl-tau5-a0.6-trace": [
+   0.2421875,
+   0.36425558940637903
+  ],
+  "ssr-fepush-rdpush-a0.6-trace": [
+   0.014322916666666666,
+   0.027290522998549897
+  ]
+ },
+ "latency": {
+  "csr-fettl-rdpush-tau5-a0.6-trace|initial": [
+   1321.837499999965,
+   1335.6898868843364
+  ],
+  "csr-fettl-rdpush-tau5-a0.6-trace|nav": [
+   106.63721590913006,
+   107.43854182026735
+  ],
+  "ssr-fettl-rdttl-tau5-a0.6-trace|initial": [
+   343.7484374999767,
+   341.3861246907246
+  ],
+  "ssr-fettl-rdttl-tau5-a0.6-trace|nav": [
+   172.0612215908477,
+   170.43940121667126
+  ],
+  "ssr-feoff-rdttl-tau5-a0.6-trace|initial": [
+   361.97500000015134,
+   356.21160504570815
+  ],
+  "ssr-feoff-rdttl-tau5-a0.6-trace|nav": [
+   189.95113636371255,
+   184.93693589275807
+  ],
+  "ssr-fepush-rdpush-a0.6-trace|initial": [
+   359.86406250018626,
+   359.9237279585085
+  ],
+  "ssr-fepush-rdpush-a0.6-trace|nav": [
+   189.17585227277596,
+   190.98439709442994
+  ]
+ },
+ "outcome_calibration": {
+  "1": [
+   172,
+   0.15970083839668733,
+   0.0755813953488372
+  ],
+  "2": [
+   101,
+   0.2539076996508008,
+   0.19801980198019803
+  ],
+  "3": [
+   123,
+   0.3574409207742552,
+   0.21138211382113822
+  ],
+  "4": [
+   166,
+   0.45370706297433006,
+   0.3253012048192771
+  ],
+  "5": [
+   255,
+   0.5542843577345573,
+   0.4
+  ],
+  "6": [
+   167,
+   0.6439668163219111,
+   0.48502994011976047
+  ],
+  "7": [
+   69,
+   0.7512608183129188,
+   0.5797101449275363
+  ],
+  "8": [
+   51,
+   0.8384380093818078,
+   0.7254901960784313
+  ],
+  "9": [
+   21,
+   0.936890716624841,
+   0.8095238095238095
+  ]
+ },
+ "criteria": {
+  "W1 pooled MAE <= 0.03": [
+   false,
+   "0.0499"
+  ],
+  "W2 every cell within 0.05": [
+   false,
+   "max 0.1221"
+  ],
+  "W3 orderings": [
+   true,
+   "6/6"
+  ],
+  "W4 oracle integrity": [
+   true,
+   "ahead 0, runs without writes 0, errors 0, purge lag p99 7 ms"
+  ],
+  "W5 predictions before runs": [
+   true,
+   "16/16"
+  ],
+  "L1 mean latency error <= 3%": [
+   true,
+   "1.08% over 8 (cell, action)"
+  ],
+  "L2 every (cell, action) within max(5%, 10 ms)": [
+   true,
+   "max 2.64%"
+  ],
+  "O1 outcome calibration (deciles, n >= 100) within 0.05": [
+   false,
+   "1: n=172 pred 0.160 obs 0.076; 2: n=101 pred 0.254 obs 0.198; 3: n=123 pred 0.357 obs 0.211; 4: n=166 pred 0.454 obs 0.325; 5: n=255 pred 0.554 obs 0.400; 6: n=167 pred 0.644 obs 0.485; 7: n=69 pred 0.751 obs 0.580; 8: n=51 pred 0.838 obs 0.725; 9: n=21 pred 0.937 obs 0.810"
+  ],
+  "O2 Brier skill > 0": [
+   true,
+   "Brier 0.1779 ref 0.3602 skill +0.506; top-1 0.858 over 3072 views"
+  ],
+  "O3 Brier - expected Brier <= 0.03": [
+   true,
+   "+0.0262"
+  ]
+ }
+}

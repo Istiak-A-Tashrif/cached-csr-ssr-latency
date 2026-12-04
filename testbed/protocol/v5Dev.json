@@ -1,0 +1,158 @@
+{
+ "pages": 8,
+ "users": 16,
+ "sessionLen": 12,
+ "predictor": "predict_runR3.py",
+ "dev": true,
+ "rtt": 100,
+ "d": 25,
+ "eps": {
+  "all": [
+   0.05,
+   0.1,
+   0.25,
+   0.5
+  ],
+  "ttl_only": [
+   0.05,
+   0.1,
+   0.25,
+   0.5
+  ]
+ },
+ "runs": [
+  {
+   "seed": 1120,
+   "rtt": 100,
+   "mode": "csr",
+   "fe": "ttl",
+   "rp": false,
+   "S": 0,
+   "R": 3600,
+   "T": 3600,
+   "alpha": 0.7,
+   "d": 25,
+   "proc": {
+    "kind": "poisson",
+    "lam": 1.8
+   },
+   "thinkMs": 2000,
+   "slots": 4,
+   "slotStagger": 750,
+   "cellName": "csr-fettl-rdoff-S0-a0.7",
+   "runId": "v5Dev-s1120-r100-csr-fettl-rdoff-S0-a0.7",
+   "wseed": 1130081
+  },
+  {
+   "seed": 1120,
+   "rtt": 100,
+   "mode": "csr",
+   "fe": false,
+   "rp": "ttl",
+   "S": 3600,
+   "R": 3600,
+   "T": 60,
+   "alpha": 0.7,
+   "d": 25,
+   "proc": {
+    "kind": "poisson",
+    "lam": 1.8
+   },
+   "thinkMs": 2000,
+   "slots": 4,
+   "slotStagger": 750,
+   "cellName": "csr-feoff-rdttl-T60-a0.7",
+   "runId": "v5Dev-s1120-r100-csr-feoff-rdttl-T60-a0.7",
+   "wseed": 1130082
+  },
+  {
+   "seed": 1120,
+   "rtt": 100,
+   "mode": "ssr",
+   "fe": "ttl",
+   "rp": "ttl",
+   "S": 3600,
+   "R": 60,
+   "T": 60,
+   "alpha": 0.7,
+   "d": 25,
+   "proc": {
+    "kind": "poisson",
+    "lam": 1.8
+   },
+   "thinkMs": 2000,
+   "slots": 4,
+   "slotStagger": 750,
+   "cellName": "ssr-fettl-rdttl-R60-T60-a0.7",
+   "runId": "v5Dev-s1120-r100-ssr-fettl-rdttl-R60-T60-a0.7",
+   "wseed": 1130085
+  },
+  {
+   "seed": 1120,
+   "rtt": 100,
+   "mode": "ssr",
+   "fe": "ttl",
+   "rp": "ttl",
+   "S": 3600,
+   "R": 10,
+   "T": 10,
+   "alpha": 0.7,
+   "d": 25,
+   "proc": {
+    "kind": "poisson",
+    "lam": 1.8
+   },
+   "thinkMs": 2000,
+   "slots": 4,
+   "slotStagger": 750,
+   "cellName": "ssr-fettl-rdttl-R10-T10-a0.7",
+   "runId": "v5Dev-s1120-r100-ssr-fettl-rdttl-R10-T10-a0.7",
+   "wseed": 1130083
+  },
+  {
+   "seed": 1120,
+   "rtt": 100,
+   "mode": "ssr",
+   "fe": "push",
+   "rp": "push",
+   "S": 3600,
+   "R": 3600,
+   "T": 3600,
+   "alpha": 0.7,
+   "d": 25,
+   "proc": {
+    "kind": "poisson",
+    "lam": 1.8
+   },
+   "thinkMs": 2000,
+   "slots": 4,
+   "slotStagger": 750,
+   "cellName": "ssr-fepush-rdpush-a0.7",
+   "runId": "v5Dev-s1120-r100-ssr-fepush-rdpush-a0.7",
+   "wseed": 1130080
+  },
+  {
+   "seed": 1120,
+   "rtt": 100,
+   "mode": "ssr",
+   "fe": "ttl",
+   "rp": "push",
+   "S": 3600,
+   "R": 10,
+   "T": 3600,
+   "alpha": 0.7,
+   "d": 25,
+   "proc": {
+    "kind": "poisson",
+    "lam": 1.8
+   },
+   "thinkMs": 2000,
+   "slots": 4,
+   "slotStagger": 750,
+   "cellName": "ssr-fettl-rdpush-R10-a0.7",
+   "runId": "v5Dev-s1120-r100-ssr-fettl-rdpush-R10-a0.7",
+   "wseed": 1130084
+  }
+ ],
+ "tag": "v5Dev"
+}

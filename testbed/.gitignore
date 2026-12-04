@@ -22,6 +22,7 @@ results/server-R2/*
 
 # artifact: every file the artifact ships is tracked
 !results/revision/
+!results/r1/
 !results/server-cd/
 !results/server-R2/discarded-runs.jsonl
 !results/server-final/discarded-runs.jsonl

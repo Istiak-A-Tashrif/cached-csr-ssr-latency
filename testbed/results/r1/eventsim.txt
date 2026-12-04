@@ -1,0 +1,8 @@
+revT    cells  54  |d stale| mean 0.0003 max 0.0014 (csr-fettl-rdpush-tau1-a0.6)  |d P(db)| mean 0.0004 max 0.0033  |d lat| max 0.08%
+revR    cells  54  |d stale| mean 0.0005 max 0.0022 (csr-fettl-rdttl-tau20-a1.0)  |d P(db)| mean 0.0001 max 0.0007  |d lat| max 0.01%
+revB2T  cells  12  |d stale| mean 0.0007 max 0.0018 (ssr-fepush-rdpush-a0.6-onoff|onoff)  |d P(db)| mean 0.0021 max 0.0090  |d lat| max 0.23%
+revB2R  cells  12  |d stale| mean 0.0005 max 0.0029 (ssr-fettl-rdttl-tau5-a0.6-onoff|onoff)  |d P(db)| mean 0.0003 max 0.0017  |d lat| max 0.02%
+revHT   cells  16  |d stale| mean 0.0002 max 0.0007 (ssr-fettl-rdpush-tau4-a0.8)  |d P(db)| mean 0.0003 max 0.0017  |d lat| max 0.03%
+revHR   cells  16  |d stale| mean 0.0001 max 0.0006 (ssr-feoff-rdttl-tau4-a0.8)  |d P(db)| mean 0.0003 max 0.0017  |d lat| max 0.04%
+revCCT  cells  16  |d stale| mean 0.0003 max 0.0009 (ssr-feoff-rdttl-tau6-a0.7)  |d P(db)| mean 0.0004 max 0.0016  |d lat| max 0.03%
+revCCR  cells  16  |d stale| mean 0.0003 max 0.0006 (ssr-fettl-rdpush-tau12-a0.7)  |d P(db)| mean 0.0002 max 0.0010  |d lat| max 0.02%

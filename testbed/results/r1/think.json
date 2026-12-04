@@ -1,0 +1,99 @@
+{
+  "run": "revT-s821-r150-csr-fettl-rdttl-tau5-a1.0",
+  "scenarios": [
+    {
+      "mean_think_seconds": 0,
+      "slots": 1,
+      "expired_revisits": 0.0,
+      "stale_share": 0.39729166666666665
+    },
+    {
+      "mean_think_seconds": 0,
+      "slots": 4,
+      "expired_revisits": 0.0,
+      "stale_share": 0.46283854166666666
+    },
+    {
+      "mean_think_seconds": 1,
+      "slots": 1,
+      "expired_revisits": 0.3766161616161616,
+      "stale_share": 0.40763020833333335
+    },
+    {
+      "mean_think_seconds": 1,
+      "slots": 4,
+      "expired_revisits": 0.37252525252525254,
+      "stale_share": 0.529375
+    },
+    {
+      "mean_think_seconds": 3,
+      "slots": 1,
+      "expired_revisits": 0.7599494949494949,
+      "stale_share": 0.47390625
+    },
+    {
+      "mean_think_seconds": 3,
+      "slots": 4,
+      "expired_revisits": 0.7582828282828283,
+      "stale_share": 0.558203125
+    },
+    {
+      "mean_think_seconds": 5,
+      "slots": 1,
+      "expired_revisits": 0.8786868686868687,
+      "stale_share": 0.49997395833333336
+    },
+    {
+      "mean_think_seconds": 5,
+      "slots": 4,
+      "expired_revisits": 0.8784343434343435,
+      "stale_share": 0.5580208333333333
+    },
+    {
+      "mean_think_seconds": 10,
+      "slots": 1,
+      "expired_revisits": 0.9622727272727273,
+      "stale_share": 0.5220052083333333
+    },
+    {
+      "mean_think_seconds": 10,
+      "slots": 4,
+      "expired_revisits": 0.9622222222222222,
+      "stale_share": 0.5559895833333334
+    }
+  ],
+  "observed": {
+    "revT": {
+      "browser_revisits": 4518,
+      "background_refetch": 0
+    },
+    "revR": {
+      "browser_revisits": 4506,
+      "background_refetch": 0
+    },
+    "revB2T": {
+      "browser_revisits": 1041,
+      "background_refetch": 0
+    },
+    "revB2R": {
+      "browser_revisits": 1047,
+      "background_refetch": 0
+    },
+    "revHT": {
+      "browser_revisits": 555,
+      "background_refetch": 0
+    },
+    "revHR": {
+      "browser_revisits": 555,
+      "background_refetch": 0
+    },
+    "revCCT": {
+      "browser_revisits": 1120,
+      "background_refetch": 0
+    },
+    "revCCR": {
+      "browser_revisits": 1104,
+      "background_refetch": 0
+    }
+  }
+}

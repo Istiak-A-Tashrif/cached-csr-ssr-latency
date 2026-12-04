@@ -1,0 +1,17 @@
+(a) small stacked example: 2 users x 6 actions over 2 pages, 2.5 writes/s over 2 pages
+   csr-ttl-ttl-2-2          stale R2 0.5363 sim 0.5356   P(db) R2 0.1667 sim 0.1667
+   csr-ttl-push-2-3600      stale R2 0.1955 sim 0.1943   P(db) R2 0.3098 sim 0.3082
+   csr-False-ttl-3600-2     stale R2 0.4092 sim 0.4090   P(db) R2 0.3333 sim 0.3333
+   ssr-ttl-ttl-2-2          stale R2 0.5651 sim 0.5658   P(db) R2 0.1667 sim 0.1667
+   ssr-ttl-push-2-3600      stale R2 0.5655 sim 0.5662   P(db) R2 0.1667 sim 0.1667
+   ssr-False-ttl-3600-2     stale R2 0.4377 sim 0.4383   P(db) R2 0.3333 sim 0.3333
+   ssr-push-push-3600-3600  stale R2 0.1017 sim 0.1013   P(db) R2 0.5829 sim 0.5658
+(b) framework push over Redis TTL (never a candidate; R2's rule assumes a fresh refill)
+   ssr fe-push / redis-ttl T= 1s d=50ms: stale R2 0.027 sim 0.099  P(db) R2 0.403 sim 0.373  latency R2 193.4 sim 191.9 ms
+   ssr fe-push / redis-ttl T= 1s d= 0ms: stale R2 0.027 sim 0.098  P(db) R2 0.384 sim 0.359  latency R2 173.2 sim 173.2 ms
+   ssr fe-push / redis-ttl T= 5s d=50ms: stale R2 0.027 sim 0.445  P(db) R2 0.403 sim 0.231  latency R2 193.4 sim 184.8 ms
+   ssr fe-push / redis-ttl T= 5s d= 0ms: stale R2 0.027 sim 0.442  P(db) R2 0.384 sim 0.228  latency R2 173.2 sim 173.2 ms
+   ssr fe-push / redis-ttl T=20s d=50ms: stale R2 0.027 sim 0.771  P(db) R2 0.403 sim 0.091  latency R2 193.4 sim 177.8 ms
+   ssr fe-push / redis-ttl T=20s d= 0ms: stale R2 0.027 sim 0.773  P(db) R2 0.384 sim 0.088  latency R2 173.2 sim 173.2 ms
+   ssr fe-push / redis-ttl T=60s d=50ms: stale R2 0.027 sim 0.893  P(db) R2 0.403 sim 0.042  latency R2 193.4 sim 175.3 ms
+   ssr fe-push / redis-ttl T=60s d= 0ms: stale R2 0.027 sim 0.890  P(db) R2 0.384 sim 0.042  latency R2 173.2 sim 173.2 ms

@@ -26,8 +26,8 @@ v9b & v9 with the certificate trusted & real path invalid (RTT 490--1{,}700\,ms)
 \multicolumn{4}{l}{\emph{Latency, transfer and limits}}\\
 S & v7 equations recalibrated for SvelteKit & 0.69 / 2.78; rep 0.33 / 0.90 & \textbf{Accepted} \\
 LQ & v7 equations for a heavier page & 1.23 / 2.91; rep 0.61 / 2.27 & \textbf{Accepted} \\
-R & CPU throttling, two calibrated levels (macOS) & 3.26 / 5.05; rep 6.18 / 12.44 & Invalid: load-dependent core speed \\
-LR2 & R repeated on pinned Linux cores & 2.28 / 7.05 (C2, C4); rep 2.08 / 7.22 (C2) & Not accepted; iteration stopped \\
+LR & CPU throttling, two calibrated levels (macOS) & 3.26 / 5.05; rep 6.18 / 12.44 & Invalid: load-dependent core speed \\
+LR2 & LR repeated on pinned Linux cores & 2.28 / 7.05 (C2, C4); rep 2.08 / 7.22 (C2) & Not accepted; iteration stopped \\
 C & Concurrency, MVA (macOS) & 10.79 / 13.61; rep 15.92 / 18.68 & Invalid: load-dependent core speed \\
 P & MVA on pinned cores & 11.98 / 38.17; rep 26.56 / 83.78 & Not accepted: launch bursts, total demand \\
 P2 & Launch barrier; on-path vs total demand & 2.70 / 8.84 (C2); rep 8.86 / 15.95 & Not accepted: load-dependent demand \\
@@ -40,9 +40,10 @@ H3 & Pinned server cores; bundle-equivalent bandwidth & 8.26 / 26.21; rep 5.28 /
 W & Timeline staleness model & 0.063 (application bug); rep discarded unscored & Bug fixed; model unchanged \\
 W (re-test) & Same frozen model, 8 seeds per cell & 0.011; rep 0.009 & \textbf{Accepted} \\
 X & Joint latency and staleness with server work $d$ & 0.013, L1 1.87; rep 0.006, L1 0.95 & \textbf{Accepted} \\
-\multicolumn{4}{l}{\emph{Revision: serving layer, staleness and selection (protocol frozen before the runs)}}\\
-R & Experiment X's frozen calibration; declared write process; serving-layer distribution per view & catalogue \revTLone / \revRLone{} (latency); write processes \revBTwoTLone / \revBTwoRLone & Selection accepted; staleness and serving-layer gates not accepted (\revTFails; \revRFails; \revBTwoTFails; \revBTwoRFails) \\
+\multicolumn{4}{l}{\emph{Serving layer, staleness and selection (protocol frozen before the runs)}}\\
+R & Frozen catalogue calibration; declared write process; serving-layer distribution per view & catalogue \revTLone / \revRLone{} (latency); write processes \revBTwoTLone / \revBTwoRLone & Selection accepted; staleness and serving-layer gates not accepted (\revTFails; \revRFails; \revBTwoTFails; \revBTwoRFails) \\
 RC & R with per-page write probability; recalibrated on Conduit (36 runs) & Conduit \cdTLone / \cdRLone; second host \cdHTLone / \cdHRLone & Selection accepted; other gates not accepted (\cdTFails; \cdRFails; \cdHTFails; \cdHRFails) \\
 R2 & R with the push-exposure timing correction found post hoc on the catalogue blocks; predictions from the session distribution only & near-threshold \revHTLone / \revHRLone{} (latency) & All prediction criteria passed in both; margin selector 0 violations; regret bound missed in the replication \\
 R2 + derived margin (v4) & R2 unchanged; selector margin $z\sqrt{\sigma_s^2+\sigma_m^2}$ per candidate, $\sigma_m$ from scored blocks only & near-threshold, new conditions \ccTLone / \ccRLone{} (latency) & Selector 0 violations; regret \ccTCcRegret\% (pass) and \ccRCcRegret\% (fails the 5\% bound); not accepted; W2 missed in both \\
+R3 & Event-level timeline: per-layer TTLs, think time, interleaved users, background refreshes as events; general framework-push rule & think-time test \prospectiveTLatency{} / replication \prospectiveRLatency{} (latency) & Not accepted (L1, L2 in both: reconnection after idle); staleness, serving-layer and selection criteria passed in both \\
 \end{longtable}

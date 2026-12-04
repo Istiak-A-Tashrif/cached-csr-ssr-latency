@@ -1,0 +1,24 @@
+revHT: sd_s 0.004-0.029  (z*sd_s 0.006-0.048)
+   point         viol 1/8  abstain 0  regret mean 1.23% worst 8.49%  same pick as v4 5/8
+   margin0.05    viol 0/8  abstain 0  regret mean 4.07% worst 11.02%  same pick as v4 8/8
+   derived       viol 0/8  abstain 0  regret mean 4.07% worst 11.02%  same pick as v4 8/8
+   derived_sdm0  viol 0/8  abstain 0  regret mean 4.07% worst 11.02%  same pick as v4 8/8
+   point choices: mean P(realized > eps | prediction exact) = 0.13
+revHR: sd_s 0.004-0.025  (z*sd_s 0.006-0.041)
+   point         viol 2/8  abstain 0  regret mean 4.85% worst 10.54%  same pick as v4 5/8
+   margin0.05    viol 0/8  abstain 0  regret mean 5.81% worst 10.54%  same pick as v4 8/8
+   derived       viol 0/8  abstain 0  regret mean 5.81% worst 10.54%  same pick as v4 8/8
+   derived_sdm0  viol 0/8  abstain 0  regret mean 5.81% worst 10.54%  same pick as v4 8/8
+   point choices: mean P(realized > eps | prediction exact) = 0.09
+revCCT: sd_s 0.004-0.025  (z*sd_s 0.006-0.041)
+   point         viol 3/10  abstain 0  regret mean 1.11% worst 6.37%  same pick as v4 4/10
+   margin0.05    viol 0/10  abstain 0  regret mean 3.98% worst 11.60%  same pick as v4 10/10
+   derived       viol 0/10  abstain 0  regret mean 3.98% worst 11.60%  same pick as v4 10/10
+   derived_sdm0  viol 0/10  abstain 0  regret mean 3.98% worst 11.60%  same pick as v4 10/10
+   point choices: mean P(realized > eps | prediction exact) = 0.18
+revCCR: sd_s 0.004-0.027  (z*sd_s 0.006-0.044)
+   point         viol 0/6  abstain 0  regret mean 4.57% worst 6.85%  same pick as v4 5/6
+   margin0.05    viol 0/6  abstain 0  regret mean 7.06% worst 14.91%  same pick as v4 6/6
+   derived       viol 0/6  abstain 0  regret mean 7.06% worst 14.91%  same pick as v4 6/6
+   derived_sdm0  viol 0/6  abstain 0  regret mean 7.06% worst 14.91%  same pick as v4 6/6
+   point choices: mean P(realized > eps | prediction exact) = 0.04

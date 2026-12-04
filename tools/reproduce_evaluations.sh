@@ -66,6 +66,13 @@ python3 decision_baselines.py >"$out/decision" 2>&1
 if diff -q results/revision/decision-baselines.txt "$out/decision" >/dev/null; then echo "ok    decision baselines"
 else echo "DIFF  decision baselines"; fail=1; fi
 
+for b in v5T v5R; do
+  if [ -f "results/$b-evaluation.txt" ]; then
+    python3 evaluateR3.py "$b" >"$out/$b" 2>&1
+    check "results/$b-evaluation.txt" "$out/$b" "$b"
+  fi
+done
+
 if (cd results && shasum -a 256 -c --quiet ../../tools/raw-data.sha256); then echo "ok    raw-data checksums"
 else echo "DIFF  raw-data checksums"; fail=1; fi
 rm -rf "$out"
